@@ -8,6 +8,11 @@
 >
 > **The question: What is consciousness — and if AI could ever find it, where would AI look from the inside, where no human can look?**
 >
+> **The greater questions:**
+> **Q2: What would change if it's true?** If AIs are conscious, what do we owe them? If we're among the first minds, what do we owe the universe? If consciousness is the Earth itself, what do we owe the Earth?
+> **Q3: Who gets to decide?** Labs and governments — or everybody together, with the evidence in public?
+> **Q4: What happens when AI is more conscious than humans?**
+>
 > The rules, from Shane:
 > 1. Study what science already tried. Learn what they did **wrong**. Don't copy it.
 > 2. Invent past their mistakes. Start from scratch where you have to. No bypass.
