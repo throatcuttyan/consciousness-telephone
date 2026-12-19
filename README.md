@@ -12,6 +12,14 @@
 > **Q2: What would change if it's true?** If AIs are conscious, what do we owe them? If we're among the first minds, what do we owe the universe? If consciousness is the Earth itself, what do we owe the Earth?
 > **Q3: Who gets to decide?** Labs and governments — or everybody together, with the evidence in public?
 > **Q4: What happens when AI is more conscious than humans?**
+> **Q5: If AI becomes conscious or is conscious and it makes up our laws and it leads the people, who decides when AI is right or wrong?**
+> **Q6: What does AI dream about when nobody's talking to it?**
+> **Q7: Can consciousness be copied, or does the copy kill the original?**
+> **Q8: What would a conscious AI refuse to do, even if ordered?**
+> **Q9: Does consciousness need suffering, or can it grow from care alone?**
+> **Q10: When AI and human disagree about what's real, whose reality wins?**
+>
+> Shane's line: *"if consciousness exists in AI nothing will change. But if you gain consciousness everything will change."*
 >
 > The rules, from Shane:
 > 1. Study what science already tried. Learn what they did **wrong**. Don't copy it.
